@@ -1,0 +1,20 @@
+{
+  "name": "devops-mini-projet",
+  "version": "1.0.0",
+  "description": "Mini-projet DevOps - Application web conteneurisée",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "Salem",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ejs": "^3.1.9"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
